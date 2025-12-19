@@ -1,0 +1,23 @@
+{
+  "name": "ev-charging-mini",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EV Charging WeChat Mini Program",
+  "templateInfo": {
+    "name": "default",
+    "typescript": true,
+    "css": "sass"
+  },
+  "scripts": {
+    "build:weapp": "taro build --type weapp",
+    "dev:weapp": "taro build --type weapp --watch"
+  },
+  "dependencies": {
+    "@tarojs/components": "3.6.0",
+    "@tarojs/react": "3.6.0",
+    "@tarojs/runtime": "3.6.0",
+    "@tarojs/taro": "3.6.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}
