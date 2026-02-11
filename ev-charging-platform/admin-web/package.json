@@ -16,7 +16,7 @@
     "@react-three/postprocessing": "^3.0.4",
     "@types/three": "^0.182.0",
     "antd": "^6.1.1",
-    "axios": "^1.13.2",
+    "axios": "^1.13.5",
     "echarts": "^6.0.0",
     "echarts-for-react": "^3.0.5",
     "i18next": "^25.7.3",
